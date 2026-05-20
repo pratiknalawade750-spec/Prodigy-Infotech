@@ -1,0 +1,147 @@
+body {
+    margin: 0px;
+    padding: 0px;
+    /* background-image: url(); */
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    font-family: sans-serif;
+    /* position: fixed; */
+
+}
+
+.heading {
+    align-items: center;
+    justify-content: space-around;
+    display: flex;
+    border: 2px solid rgb(15, 14, 14);
+    background-color: rgb(33, 74, 239);
+    color: white;
+    cursor: pointer;
+    margin: 0px;
+    padding: 2px;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    /* position: sticky; */
+    /* border-radius: 15px; */
+}
+
+nav ul li {
+    /* text-align: center; */
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    position: relative;
+
+    /* justify-content: center; */
+}
+
+.dropdown-btn {
+    border: 2px solid rgb(187, 173, 169);
+    background-color: rgb(176, 162, 162);
+    display: none;
+    gap: 5px;
+    position: absolute;
+    flex-direction: column;
+    width: 180px;
+    gap: 10px;
+    z-index: 1;
+    top: 30px;
+}
+
+
+
+nav ul li:hover .dropdown-btn {
+    display: flex;
+    text-align: center;
+
+}
+
+.dropdown-btn p:hover {
+    transform: scale(1.1);
+    transition: .7s;
+    background-color: rgb(205, 232, 83);
+    cursor: pointer;
+}
+
+.hero-text {
+    border: 2px solid rgb(243, 139, 160);
+    background-color: rgb(234, 159, 159);
+    height: 40vh;
+    /* border-radius: 15px; */
+    /* margin-top: 5px; */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+    margin-top: 70px;
+
+}
+
+.info {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-decoration: underline;
+    font-size: 20px;
+
+}
+
+.jarvis {
+    display: flex;
+    justify-content: flex-end;
+    background: none;
+}
+
+.jarvis img {
+    width: 300px;
+    border-radius: 180px;
+    background: none;
+    /* background-color: */
+}
+
+.About {
+    border: 2px solid rgb(39, 191, 208);
+    /* margin-top: 5px; */
+    /* border-radius: 10px; */
+    width: auto;
+    text-align: center;
+    background-color: rgb(96, 138, 138);
+    justify-content: center;
+    align-items: center;
+    height: 22vh;
+    font-family: sans-serif;
+
+}
+
+.About a {
+    text-decoration: none;
+    background-color: rgb(51, 245, 51);
+    padding: 9px 10px;
+    margin-top: 10px;
+    border-radius: 10px;
+
+}
+
+.projects {
+    /* border: 2px solid; */
+    /* text-decoration: underline; */
+    /* text-align: center; */
+    align-items: center;
+    margin: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+.contact {
+    background-color: rgb(197, 138, 252);
+    border: 2px solid rgb(241, 136, 241);
+}
+
+footer {
+    background-color: rgb(23, 23, 23);
+    color: white;
+}
