@@ -34,12 +34,12 @@ h1 {
     border: none;
 }
 
-/* .box:hover {
+ .box:hover {
     background-color: rgb(176, 206, 196);
     transform: scale(1.05);
     transition: .3s ease;
     cursor: pointer;
-} */
+} 
 .reset{
     margin-top: 25px;
     margin: 5px;
